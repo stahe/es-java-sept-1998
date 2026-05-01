@@ -2,46 +2,46 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://stahe.github.io/es-java-sept-1998/index.html</loc>
-         <lastmod>2026-04-08</lastmod>
+         <lastmod>2026-05-01</lastmod>
     </url>
     <url>
          <loc>https://stahe.github.io/es-java-sept-1998/----clases-e-interfaces.html</loc>
-         <lastmod>2026-04-08</lastmod>
+         <lastmod>2026-05-01</lastmod>
     </url>
     <url>
-         <loc>https://stahe.github.io/es-java-sept-1998/----los-subprocesos-o-de-ejecucion.html</loc>
-         <lastmod>2026-04-08</lastmod>
+         <loc>https://stahe.github.io/es-java-sept-1998/----hilos-.html</loc>
+         <lastmod>2026-05-01</lastmod>
     </url>
     <url>
-         <loc>https://stahe.github.io/es-java-sept-1998/clases-de-uso-comun-de-java.html</loc>
-         <lastmod>2026-04-08</lastmod>
+         <loc>https://stahe.github.io/es-java-sept-1998/-fundamentos-del-lenguaje-java.html</loc>
+         <lastmod>2026-05-01</lastmod>
+    </url>
+    <url>
+         <loc>https://stahe.github.io/es-java-sept-1998/clases-de-uso-comun-en-java-.html</loc>
+         <lastmod>2026-05-01</lastmod>
     </url>
     <url>
          <loc>https://stahe.github.io/es-java-sept-1998/creacion-de-aplicaciones-distribuidas-corba.html</loc>
-         <lastmod>2026-04-08</lastmod>
-    </url>
-    <url>
-         <loc>https://stahe.github.io/es-java-sept-1998/fundamentos-del-lenguaje-java.html</loc>
-         <lastmod>2026-04-08</lastmod>
+         <lastmod>2026-05-01</lastmod>
     </url>
     <url>
          <loc>https://stahe.github.io/es-java-sept-1998/gestion-de-bases-de-datos-con-la-api-jdbc.html</loc>
-         <lastmod>2026-04-08</lastmod>
+         <lastmod>2026-05-01</lastmod>
     </url>
     <url>
-         <loc>https://stahe.github.io/es-java-sept-1998/interfaces-graficas.html</loc>
-         <lastmod>2026-04-08</lastmod>
+         <loc>https://stahe.github.io/es-java-sept-1998/interfaces-graficas-de-usuario.html</loc>
+         <lastmod>2026-05-01</lastmod>
     </url>
     <url>
          <loc>https://stahe.github.io/es-java-sept-1998/introduccion.html</loc>
-         <lastmod>2026-04-08</lastmod>
+         <lastmod>2026-05-01</lastmod>
     </url>
     <url>
          <loc>https://stahe.github.io/es-java-sept-1998/java-rmi.html</loc>
-         <lastmod>2026-04-08</lastmod>
+         <lastmod>2026-05-01</lastmod>
     </url>
     <url>
-         <loc>https://stahe.github.io/es-java-sept-1998/programacion-tcp-ip-.html</loc>
-         <lastmod>2026-04-08</lastmod>
+         <loc>https://stahe.github.io/es-java-sept-1998/programacion-tcp-ip.html</loc>
+         <lastmod>2026-05-01</lastmod>
     </url>
 </urlset>
